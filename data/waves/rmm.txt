@@ -19175,3 +19175,5 @@
         2026          11          27  5.18497974E-02  -1.2662078               3   1.2672690      Gottschalk10_method:_OLR_&_ACCESS_wind      
         2026          11          28 -0.36160776      -1.1462970               2   1.2019805      Gottschalk10_method:_OLR_&_ACCESS_wind      
         2026          11          29 -0.62449276     -0.97481233               2   1.1576918      Gottschalk10_method:_OLR_&_ACCESS_wind      
+        2026          11          30 -0.90491569     -0.91416258               2   1.2862992      Gottschalk10_method:_OLR_&_ACCESS_wind      
+        2026          12           1 -0.86751622      -1.2778225               2   1.5444788      Gottschalk10_method:_OLR_&_ACCESS_wind      
